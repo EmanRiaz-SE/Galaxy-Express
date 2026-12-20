@@ -1,0 +1,5 @@
+1,Galaxy Central Terminal,Dustwood Frontier,08:00,GX-101,40,120,10
+2,Galaxy Central Terminal,Everdream Kingdom,09:30,GX-102,40,250,10
+3,Galaxy Central Terminal,Shinobi Valley,11:00,GX-103,40,400,10
+4,Galaxy Central Terminal,Fernwood Valley,14:00,GX-104,40,550,10
+5,Galaxy Central Terminal,Celestia Moon,17:00,GX-105,40,800,10
